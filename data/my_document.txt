@@ -1,0 +1,25 @@
+Arctic System Dynamics: Polar Bear Survival Under Changing Constraints
+
+Polar bears rely primarily on seals for nutrition. However, this dependence is mediated by sea ice availability, which acts as a hunting platform rather than a food source itself. In years with stable ice, bears accumulate fat reserves sufficient to sustain long fasting periods.
+
+Fat accumulation is not constant across individuals. Younger bears, especially subadults, often fail to reach optimal fat thresholds before seasonal ice melt. This creates a divergence: some individuals maintain energy balance, while others enter metabolic deficit earlier in the season.
+
+Interestingly, polar bears are capable of opportunistic feeding. In rare cases, they consume bird eggs, carrion, or even vegetation. However, these sources do not provide sufficient caloric density to replace seals as a primary energy source.
+
+A paradox emerges in late summer. While open water increases access to alternative prey like fish, the energetic cost of swimming long distances often exceeds the caloric gain. Thus, increased prey diversity does not necessarily improve survival.
+
+Climate change introduces a second-order effect. Earlier ice melt reduces hunting time, but also alters seal behavior. Some seal populations shift breeding locations, which can either increase or decrease accessibility depending on region.
+
+Conflicting observations have been reported. In certain Arctic regions, polar bear body condition has improved slightly despite reduced ice coverage. Researchers hypothesize this may be due to localized increases in seal density, though the effect is not consistent across populations.
+
+Another factor is learned behavior. Bears that adapt hunting strategies—such as ambushing seals near breathing holes—can partially compensate for reduced ice coverage. However, such strategies require experience and are less common among younger individuals.
+
+Energy balance can be approximated as:
+
+Energy = Intake − (Movement Cost + Thermoregulation + Fasting Loss)
+
+If this value remains positive over a seasonal cycle, the bear survives. If negative, the bear enters a decline phase that may lead to mortality.
+
+A critical misunderstanding is that more open water always harms polar bears. In reality, the relationship is nonlinear: moderate ice loss can temporarily improve hunting in some regions, while extreme loss leads to collapse.
+
+Finally, ecosystem effects cascade. Declining polar bear populations alter scavenger dynamics, which in turn affects nutrient distribution across Arctic coastal systems.
